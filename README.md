@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/faustbrian/go-lease/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-lease/actions/workflows/ci.yml)
 [![Documentation](https://img.shields.io/badge/docs-adoption_and_API-blue)](docs/index.md)
-[![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-lease/v3.svg)](https://pkg.go.dev/github.com/faustbrian/go-lease/v3)
+[![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-lease/v4.svg)](https://pkg.go.dev/github.com/faustbrian/go-lease/v4)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-lease?sort=semver)](https://github.com/faustbrian/go-lease/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -20,7 +20,7 @@ with publication.
 
 ## Adoption entry points
 
-The root module is `github.com/faustbrian/go-lease/v3` (stable).
+The root module is `github.com/faustbrian/go-lease/v4` (stable).
 It requires Go 1.27.0. Pin the published `v3.0.0` root tag
 with `go get github.com/faustbrian/go-lease/v3@v3.0.0`.
 Root subpackages share this module; they need no separate installation.
@@ -30,7 +30,7 @@ examples, operational constraints, and contributor references.
 
 ## Five-minute start
 
-Import `github.com/faustbrian/go-lease/v3` and add `/v3` before backend or
+Import `github.com/faustbrian/go-lease/v4` and add `/v4` before backend or
 adapter package names. Earlier majors keep their own module paths; see the
 [compatibility guide](docs/compatibility.md) before upgrading.
 

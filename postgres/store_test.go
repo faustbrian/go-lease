@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	migrations "github.com/faustbrian/go-migrations/v4"
+	lease "github.com/faustbrian/go-lease/v4"
+	migrations "github.com/faustbrian/go-migrations/v5"
 	"github.com/jackc/pgx/v5"
 )
 

@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"sync"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 type resource struct {

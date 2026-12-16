@@ -1,6 +1,6 @@
 package postgres
 
-import migrations "github.com/faustbrian/go-migrations/v4"
+import migrations "github.com/faustbrian/go-migrations/v5"
 
 // Migration is the value description of lease/fence schema DDL, not execution
 // or permission authority. Dropping/recreating it loses the continuity epoch.
@@ -46,7 +46,7 @@ DROP TABLE lease_fences;`,
 	}
 }
 
-// GoMigration validates the DDL into go-migrations/v4's immutable value with
+// GoMigration validates the DDL into go-migrations/v5's immutable value with
 // TransactionModeDefault. It performs no database work or continuity recovery;
 // the caller owns migration execution and any adoption/rollback consequences.
 func GoMigration() (migrations.Migration, error) {

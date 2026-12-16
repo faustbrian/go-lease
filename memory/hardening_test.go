@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	"github.com/faustbrian/go-lease/v3/leasetest"
+	lease "github.com/faustbrian/go-lease/v4"
+	"github.com/faustbrian/go-lease/v4/leasetest"
 )
 
 func TestOptionsCapacityAndOverflowAreBounded(t *testing.T) {

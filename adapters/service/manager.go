@@ -11,7 +11,7 @@ import (
 	"errors"
 	"sync"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 	serviceintegration "github.com/faustbrian/go-service/v3/integration"
 )
 

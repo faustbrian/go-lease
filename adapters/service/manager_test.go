@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 func TestCanonicalManagerValidatesConstruction(t *testing.T) {

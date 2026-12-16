@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 // Options bounds and configures the process-local reference backend.

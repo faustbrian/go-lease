@@ -6,7 +6,7 @@ in reports.
 
 Published v1 releases use `github.com/faustbrian/go-lease`, v2 releases use
 `github.com/faustbrian/go-lease/v2`, and v3 releases use
-`github.com/faustbrian/go-lease/v3`. Security reports should identify the
+`github.com/faustbrian/go-lease/v4`. Security reports should identify the
 affected module path and version, backend, continuity epoch, stale-owner
 sequence, protected-resource fence behavior, and any ambiguous operation.
 

@@ -9,8 +9,8 @@ import (
 	"log"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	leasevalkey "github.com/faustbrian/go-lease/v3/valkey"
+	lease "github.com/faustbrian/go-lease/v4"
+	leasevalkey "github.com/faustbrian/go-lease/v4/valkey"
 	valkeygo "github.com/valkey-io/valkey-go"
 )
 

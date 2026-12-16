@@ -9,7 +9,7 @@ import (
 	"context"
 	"errors"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 // Run acquires key, invokes callback synchronously with the token, and joins

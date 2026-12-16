@@ -29,6 +29,13 @@ keep those package names, so only the import path changes. This removal
 precedes the 180-day window the v1.1 deprecation announced because owned
 consumers move with this release.
 
+Adopting v4 replaces `/v3` with `/v4` in lease imports and
+`github.com/faustbrian/go-migrations/v4` with `/v5`. `postgres.GoMigration`
+returns the `go-migrations/v5` type with the same version, name, SQL and
+checksum, so ledgers written by go-migrations v4 runners stay valid without
+alignment. Key derivation, schema and fencing tokens are unchanged, and
+nothing else in the API changes.
+
 Adopting v3 requires adding `/v3` to lease imports. `postgres.GoMigration`
 returns the `go-migrations/v4` type with the same version, name, SQL and
 checksum; runners moving from go-migrations v2 must first complete the
