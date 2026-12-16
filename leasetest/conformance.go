@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 // BackendFixture supplies one isolated backend and an expiry transition.

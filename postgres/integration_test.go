@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	"github.com/faustbrian/go-lease/v3/leasetest"
-	leasepostgres "github.com/faustbrian/go-lease/v3/postgres"
+	lease "github.com/faustbrian/go-lease/v4"
+	"github.com/faustbrian/go-lease/v4/leasetest"
+	leasepostgres "github.com/faustbrian/go-lease/v4/postgres"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"

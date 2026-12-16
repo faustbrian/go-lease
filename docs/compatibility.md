@@ -5,7 +5,7 @@
 
 The minimum Go version is 1.27.0; CI uses the patched Go 1.27.3 runtime.
 Applications should rebuild with the latest supported Go security patch.
-The v3 API baseline is checked by
+The v4 API baseline is checked by
 `golib api check --module .` through the pinned public verifier. PostgreSQL
 versions 14 through 18 and Valkey 9 are exercised by the integration matrix.
 
@@ -28,6 +28,13 @@ The canonical integration paths are `adapters/queue`, `adapters/scheduler`, and
 keep those package names, so only the import path changes. This removal
 precedes the 180-day window the v1.1 deprecation announced because owned
 consumers move with this release.
+
+Adopting v4 replaces `/v3` with `/v4` in lease imports and
+`github.com/faustbrian/go-migrations/v4` with `/v5`. `postgres.GoMigration`
+returns the `go-migrations/v5` type with the same version, name, SQL and
+checksum, so ledgers written by go-migrations v4 runners stay valid without
+alignment. Key derivation, schema and fencing tokens are unchanged, and
+nothing else in the API changes.
 
 Adopting v3 requires adding `/v3` to lease imports. `postgres.GoMigration`
 returns the `go-migrations/v4` type with the same version, name, SQL and

@@ -10,8 +10,8 @@ import (
 	"context"
 	"fmt"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	"github.com/faustbrian/go-lease/v3/internal/guard"
+	lease "github.com/faustbrian/go-lease/v4"
+	"github.com/faustbrian/go-lease/v4/internal/guard"
 	"github.com/faustbrian/go-queue/v2/core"
 )
 

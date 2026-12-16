@@ -10,8 +10,8 @@ import (
 	"os"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	leasepostgres "github.com/faustbrian/go-lease/v3/postgres"
+	lease "github.com/faustbrian/go-lease/v4"
+	leasepostgres "github.com/faustbrian/go-lease/v4/postgres"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

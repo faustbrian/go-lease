@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 type serviceClock struct{ now time.Time }

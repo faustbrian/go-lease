@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 	valkeygo "github.com/valkey-io/valkey-go"
 	valkeymock "github.com/valkey-io/valkey-go/mock"
 	"go.uber.org/mock/gomock"

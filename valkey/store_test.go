@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 // Captures operation/key/argument shapes and injects reply classes. It does not

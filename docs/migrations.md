@@ -3,10 +3,13 @@
 [Documentation map](index.md) · [Repository README](../README.md)
 [Next: API reference](api.md)
 
-`postgres.GoMigration` returns an immutable `go-migrations/v4` migration.
-Its checksum matches the v2-era value, but go-migrations v4 records history in
-`public.migrations`; complete the [ledger name upgrade](https://github.com/faustbrian/go-migrations/blob/v4.0.0/docs/operations.md#ledger-name-upgrade) before the first
-v4 run.
+`postgres.GoMigration` returns an immutable `go-migrations/v5` migration.
+Its checksum matches the v2-era value, and go-migrations v5 reads the same
+`public.migrations` ledger that v4 runners wrote, so history moves without
+alignment. Runners still on go-migrations v2 must first complete the
+[ledger name upgrade](https://github.com/faustbrian/go-migrations/blob/v4.0.0/docs/operations.md#ledger-name-upgrade).
+go-migrations v5 runs PostgreSQL through a dedicated caller-owned
+`*pgxpool.Pool`; release every migration session before closing that pool.
 Migration 1 creates `lease_fences`, `lease_records`, expiry and cleanup indexes,
 checks, and the foreign key between lease rows and counters.
 

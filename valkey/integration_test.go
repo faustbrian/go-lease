@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	"github.com/faustbrian/go-lease/v3/leasetest"
-	leasevalkey "github.com/faustbrian/go-lease/v3/valkey"
+	lease "github.com/faustbrian/go-lease/v4"
+	"github.com/faustbrian/go-lease/v4/leasetest"
+	leasevalkey "github.com/faustbrian/go-lease/v4/valkey"
 	valkeygo "github.com/valkey-io/valkey-go"
 )
 

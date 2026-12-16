@@ -1,9 +1,9 @@
-module github.com/faustbrian/go-lease/v3
+module github.com/faustbrian/go-lease/v4
 
 go 1.27.0
 
 require (
-	github.com/faustbrian/go-migrations/v4 v4.0.1
+	github.com/faustbrian/go-migrations/v5 v5.0.0
 	github.com/faustbrian/go-queue/v2 v2.1.0
 	github.com/faustbrian/go-service/v3 v3.4.0
 	github.com/jackc/pgx/v5 v5.13.0

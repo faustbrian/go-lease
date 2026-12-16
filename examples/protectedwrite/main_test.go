@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	lease "github.com/faustbrian/go-lease/v3"
+	lease "github.com/faustbrian/go-lease/v4"
 )
 
 func TestResourceRejectsStaleAndReplayWrites(t *testing.T) {

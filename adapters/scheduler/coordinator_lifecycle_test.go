@@ -6,10 +6,10 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	leasescheduler "github.com/faustbrian/go-lease/v3/adapters/scheduler"
-	"github.com/faustbrian/go-lease/v3/leasetest"
-	"github.com/faustbrian/go-lease/v3/memory"
+	lease "github.com/faustbrian/go-lease/v4"
+	leasescheduler "github.com/faustbrian/go-lease/v4/adapters/scheduler"
+	"github.com/faustbrian/go-lease/v4/leasetest"
+	"github.com/faustbrian/go-lease/v4/memory"
 )
 
 func TestOnOneServerProvidesFenceAndReleases(t *testing.T) {

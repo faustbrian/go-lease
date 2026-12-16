@@ -6,10 +6,10 @@ import (
 	"testing"
 	"time"
 
-	lease "github.com/faustbrian/go-lease/v3"
-	leasequeue "github.com/faustbrian/go-lease/v3/adapters/queue"
-	"github.com/faustbrian/go-lease/v3/leasetest"
-	"github.com/faustbrian/go-lease/v3/memory"
+	lease "github.com/faustbrian/go-lease/v4"
+	leasequeue "github.com/faustbrian/go-lease/v4/adapters/queue"
+	"github.com/faustbrian/go-lease/v4/leasetest"
+	"github.com/faustbrian/go-lease/v4/memory"
 	"github.com/faustbrian/go-queue/v2/core"
 )
 
