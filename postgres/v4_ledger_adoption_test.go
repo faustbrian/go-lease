@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	thispostgres "github.com/faustbrian/go-lease/v4/postgres"
+	leasepostgres "github.com/faustbrian/go-lease/v4/postgres"
 	migrations "github.com/faustbrian/go-migrations/v5"
 	migrationspostgres "github.com/faustbrian/go-migrations/v5/postgres"
 	"github.com/jackc/pgx/v5"
@@ -60,10 +60,7 @@ func TestGoMigrationsV5AdoptsV4Ledger(t *testing.T) {
 	pool := openAdoptionDatabase(ctx, t, url)
 
 	{
-		migration, err := thispostgres.SchemaMigration(), error(nil)
-		if err != nil {
-			t.Fatalf("schema migration 1: %v", err)
-		}
+		migration := leasepostgres.SchemaMigration()
 		if _, err := pool.Exec(ctx, migration.Up); err != nil {
 			t.Fatalf("apply schema migration 1: %v", err)
 		}
@@ -84,7 +81,7 @@ func TestGoMigrationsV5AdoptsV4Ledger(t *testing.T) {
 
 	var source adoptionSource
 	{
-		migration, err := thispostgres.GoMigration()
+		migration, err := leasepostgres.GoMigration()
 		if err != nil {
 			t.Fatalf("go migration 1: %v", err)
 		}
@@ -162,7 +159,7 @@ func openAdoptionDatabase(ctx context.Context, t *testing.T, url string) *pgxpoo
 		t.Fatalf("create database: %v", err)
 	}
 	t.Cleanup(func() {
-		cleanup, stop := context.WithTimeout(context.Background(), 30*time.Second)
+		cleanup, stop := context.WithTimeout(context.WithoutCancel(ctx), 30*time.Second)
 		defer stop()
 		if _, err := admin.Exec(cleanup, "DROP DATABASE "+pgx.Identifier{name}.Sanitize()+" WITH (FORCE)"); err != nil {
 			t.Errorf("drop database: %v", err)
