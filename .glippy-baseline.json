@@ -135,6 +135,27 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-background",
+      "path": "adapters/service/manager.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "04feacb1a9989bb95ff101ca77c3d0b5627b26d492b5ad1afb254ea8cd6c49a4",
+      "count": 2
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "adapters/service/manager.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "4de2f4c1ed052408f8b2c57fbbbae5ff7a28e73c7c0e2fd12a6ee32761d6ada5",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "adapters/service/manager.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "abd8fcd39ec820e5821da0a2ee8d794d423d18ea34ff6df2225f710767134d10",
+      "count": 1
+    },
+    {
       "rule_id": "nil-flow",
       "path": "benchmark_test.go",
       "message_key": "nil-field-access",
@@ -198,11 +219,32 @@
       "count": 4
     },
     {
+      "rule_id": "context/no-background",
+      "path": "examples/postgres/main.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "55f8d7b59799085fb05a85b0e4cab8f2c92fabde83009292d70baf7f4a9dda04",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "examples/postgres/main.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "c9b85ed82518fbf8f5f444f87b212ba9898e1b3ac1202f9c9a9f88feaa673343",
+      "count": 1
+    },
+    {
       "rule_id": "exit-after-defer",
       "path": "examples/postgres/main.go",
       "message_key": "exit-after-defer",
       "source_fingerprint": "396a682128610b325b844e7357a5efe119c65002a9ded721a3da472824951da2",
       "count": 2
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "examples/postgres/main.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "396a682128610b325b844e7357a5efe119c65002a9ded721a3da472824951da2",
+      "count": 3
     },
     {
       "rule_id": "nil-flow",
@@ -212,11 +254,46 @@
       "count": 1
     },
     {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "examples/protectedwrite/main.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "14442e39d6d5388bd777bdcc75fe51167b47b2886577ca50b25d3181a9d54107",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "examples/protectedwrite/main.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "4c06d2005161b75f8a11aad4dae42c2b3b10f0022e63f8adcf6bc70d78f54d95",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "examples/valkey/main.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "55f8d7b59799085fb05a85b0e4cab8f2c92fabde83009292d70baf7f4a9dda04",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "examples/valkey/main.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "c9b85ed82518fbf8f5f444f87b212ba9898e1b3ac1202f9c9a9f88feaa673343",
+      "count": 1
+    },
+    {
       "rule_id": "exit-after-defer",
       "path": "examples/valkey/main.go",
       "message_key": "exit-after-defer",
       "source_fingerprint": "396a682128610b325b844e7357a5efe119c65002a9ded721a3da472824951da2",
       "count": 2
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "examples/valkey/main.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "396a682128610b325b844e7357a5efe119c65002a9ded721a3da472824951da2",
+      "count": 3
     },
     {
       "rule_id": "nil-flow",
@@ -261,6 +338,20 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-background",
+      "path": "internal/guard/guard.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "53cdaaac0ca5238995c14acd53759fe4d373a092976fb5a9d22e4d8d1b023e99",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "internal/guard/guard.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "c9949052f7f80be32d5e5201b0418ece82f04ab6ae45aedc849f8f7d418b4bb5",
+      "count": 1
+    },
+    {
       "rule_id": "nil-flow",
       "path": "internal/guard/guard_test.go",
       "message_key": "nil-dereference",
@@ -273,6 +364,13 @@
       "message_key": "nil-dereference",
       "source_fingerprint": "ed89c78e8c38c550eb9fcb2656bbbf9b67b72f870ce74183ada1ebe6e3f2ef91",
       "count": 2
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "leasetest/conformance.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "1c4843b6edd951e7106d680110f6fb123e6f854f1cfa7d6fe198a58bdeafeb6c",
+      "count": 14
     },
     {
       "rule_id": "nil-flow",
