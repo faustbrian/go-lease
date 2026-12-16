@@ -21,8 +21,8 @@ with publication.
 ## Adoption entry points
 
 The root module is `github.com/faustbrian/go-lease/v4` (stable).
-It requires Go 1.27.0. Pin the published `v3.0.0` root tag
-with `go get github.com/faustbrian/go-lease/v3@v3.0.0`.
+It requires Go 1.27.0. Pin the published `v4.0.0` root tag
+with `go get github.com/faustbrian/go-lease/v4@v4.0.0`.
 Root subpackages share this module; they need no separate installation.
 
 Start with the [documentation map](docs/index.md) for package selection,

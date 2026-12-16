@@ -13,6 +13,9 @@
   `github.com/faustbrian/go-migrations/v4` with `/v5` in imports, and build the
   go-migrations backend from a dedicated `*pgxpool.Pool`. No other API
   changes.
+- v3 and v4 lease clients read and write the same PostgreSQL and Valkey state
+  with the same key derivation and fencing tokens, so during a rolling upgrade
+  they share one continuity epoch.
 
 ## 3.0.0 - 2026-10-22
 
