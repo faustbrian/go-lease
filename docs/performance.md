@@ -3,10 +3,9 @@
 [Documentation map](index.md) · [Repository README](../README.md)
 [Next: API reference](api.md)
 
-The explicit full route, `make check-full`, retains the native `./...`
-benchmark operation at `100ms` with a `20m` timeout for acquisition/release
-and renewal latency and allocation baselines. Ordinary local gates do not run
-this campaign. Run live backend benchmarks in the deployment region before
+`go test ./... -run '^$' -bench . -benchtime=100ms -timeout=20m` measures
+acquisition/release and renewal latency and allocation baselines. CI does not
+run the benchmarks. Run live backend benchmarks in the deployment region before
 setting TTL and margins; local memory results are not network predictions.
 
 Contention serializes per key by design. Shard unrelated work across distinct

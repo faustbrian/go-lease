@@ -3,9 +3,9 @@
 [Documentation map](index.md) · [Repository README](../README.md)
 [Next: API reference](api.md)
 
-The explicit full route, `make check-full`, runs
+Run the benchmarks with
 `go test ./... -run '^$' -bench . -benchmem
--benchtime=100ms`. Baselines are environment-specific; capture the full output
+-benchtime=100ms`; CI does not run them. Baselines are environment-specific; capture the full output
 with CPU, operating system, Go version, and backend versions before comparing a
 change.
 

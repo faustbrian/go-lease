@@ -52,4 +52,4 @@ Queue, scheduler, and service integrations use `adapters/queue`,
 `leasequeue`, `leasescheduler`, and `leaseservice` facade paths.
 
 All exported declarations are also available through `go doc` and protected by
-`golib api check --module .` through the pinned public verifier.
+the API compatibility check, `scripts/check.sh api`.

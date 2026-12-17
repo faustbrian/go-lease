@@ -79,15 +79,10 @@ and [changelog](CHANGELOG.md).
 Use the [documentation index](docs/README.md) for package-owned guides,
 operational contracts, examples, and maintainer references.
 
-For ecosystem-wide package selection and ownership guidance, see the versioned
-[Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v2.1.1/docs/ecosystem/README.md)
-and its [Persistence and durability family](https://github.com/faustbrian/go-library-tools/blob/v2.1.1/docs/ecosystem/design-language.md#package-families-and-selection).
-
 ## Development
 
 `GOWORK=off go test ./...` runs standalone tests and deterministic fuzz seeds.
-`make check` and `make ci` use the public verifier's bounded local route and
-retain the manifest's PostgreSQL/Valkey prerequisites; unconfigured direct Go
-tests skip live cases. `make check-full` retains the full scheduled/release
-campaigns. See [contributing](CONTRIBUTING.md#verification) for focused active
-fuzzing, optional local mutation and explicit backend qualification.
+`scripts/check.sh` runs the same checks as CI. The live PostgreSQL and Valkey
+tests skip unless `POSTGRES_URL` and `VALKEY_ADDRESS` are set; CI provides both.
+See [contributing](CONTRIBUTING.md#verification) for focused active fuzzing
+and explicit backend qualification.
