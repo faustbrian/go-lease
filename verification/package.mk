@@ -1,10 +1,4 @@
-.PHONY: docs fence-mutations backend-hardening
-
-docs:
-	./scripts/check-docs.sh
-
-fence-mutations:
-	./scripts/check-fence-mutations.sh
+.PHONY: backend-hardening
 
 backend-hardening:
 	./scripts/check-backend-faults.sh

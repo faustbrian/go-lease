@@ -5,8 +5,8 @@
 
 The minimum Go version is 1.27.0; CI uses the patched Go 1.27.3 runtime.
 Applications should rebuild with the latest supported Go security patch.
-The v4 API baseline is checked by
-`golib api check --module .` through the pinned public verifier. PostgreSQL
+CI checks pull requests for incompatible API changes with
+`scripts/check.sh api`. PostgreSQL
 versions 14 through 18 and Valkey 9 are exercised by the integration matrix.
 
 Valkey script response shapes are versioned implicitly by the client release;
